@@ -10,11 +10,11 @@
 
 ### Q1. What is LangChain and why was it created? What problem does it solve?
 
-LangChain is an open-source framework designed to simplify the development of
+<span style='color: red'>LangChain is an open-source framework designed to simplify the development of
 applications powered by large language models (LLMs). It was created because while
 LLMs like GPT-4 are powerful, building real-world applications requires far more than
 just calling an LLM API: you need to connect LLMs to external data sources, manage
-conversation history, chain multiple steps together, and integrate tools and APIs.
+conversation history, chain multiple steps together, and integrate tools and APIs.</span>
 
 The core problem it solves: LLMs by themselves are stateless and have fixed training
 knowledge. LangChain bridges the gap between a raw LLM and a production-ready AI
@@ -22,7 +22,7 @@ application by providing modular building blocks for chains, memory, agents, and
 retrieval — allowing rapid prototyping and enterprise-grade deployment of AI apps like
 chatbots, autonomous agents, and document analysis systems.
 
-##  
+##
 
 ### Q2. What are the 5 core components of LangChain? Explain each briefly?
 
