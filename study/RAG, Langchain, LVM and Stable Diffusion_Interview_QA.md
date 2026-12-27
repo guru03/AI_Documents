@@ -16,11 +16,11 @@ LLMs like GPT-4 are powerful, building real-world applications requires far more
 just calling an LLM API: you need to connect LLMs to external data sources, manage
 conversation history, chain multiple steps together, and integrate tools and APIs.</span>
 
-The core problem it solves: LLMs by themselves are stateless and have fixed training
+<span stype="color: green">The core problem it solves: LLMs by themselves are stateless and have fixed training
 knowledge. LangChain bridges the gap between a raw LLM and a production-ready AI
 application by providing modular building blocks for chains, memory, agents, and data
 retrieval — allowing rapid prototyping and enterprise-grade deployment of AI apps like
-chatbots, autonomous agents, and document analysis systems.
+chatbots, autonomous agents, and document analysis systems.</span>
 
 ##
 
