@@ -185,7 +185,7 @@
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 
     <script>
-        fetch('/src/myFile.md')
+        fetch('./src/myFile.md')
             .then(response => {
                 if (!response.ok) {
                     throw new Error('Markdown file not found');
