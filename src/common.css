@@ -1,0 +1,173 @@
+/* =========================================
+   COMMON CSS — Global Tag CSS Only
+   ========================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  line-height: 1.75;
+  padding: 2rem 1rem 4rem;
+  font-size: 16px;
+}
+
+body > div {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 3rem 3.5rem;
+  border-radius: 16px;
+}
+
+/* Top-right theme switch button */
+button {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1000;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+h1 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 2rem;
+  padding-bottom: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin: 2.25rem 0 1.25rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+  padding-bottom: 0.5rem;
+}
+
+h2:empty {
+  margin: 2rem 0;
+  padding: 0;
+  height: 1px;
+}
+
+h2 em {
+  font-style: normal;
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  border-radius: 0 8px 8px 0;
+  width: 100%;
+}
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.85rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0 8px 8px 0;
+  line-height: 1.4;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1.02rem;
+  padding-left: 0.5rem;
+}
+
+strong {
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+a {
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+code {
+  font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+ul,
+ol {
+  margin: 0.75rem 0 1.25rem 2rem;
+}
+
+li {
+  margin-bottom: 0.45rem;
+}
+
+/* Mobile Readability Boost */
+@media (max-width: 768px) {
+  body {
+    font-size: 18px;
+    line-height: 1.85;
+    padding: 1rem 0.5rem 2.5rem;
+  }
+
+  body > div {
+    padding: 1.5rem 1.25rem;
+    border-radius: 12px;
+  }
+
+  button {
+    top: 0.75rem;
+    right: 0.75rem;
+    padding: 0.65rem 1rem;
+    font-size: 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    padding: 0.75rem 0.9rem;
+    line-height: 1.45;
+  }
+
+  p {
+    font-size: 1.05rem;
+    margin-bottom: 1.15rem;
+    padding-left: 0;
+  }
+
+  li {
+    font-size: 1.05rem;
+    margin-bottom: 0.6rem;
+  }
+
+  strong {
+    font-size: 1rem;
+  }
+}
