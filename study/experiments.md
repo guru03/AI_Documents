@@ -6,23 +6,23 @@
 
 ## *Section 1 : LangChain — Framework, Components & Architecture*
 
-##
-
 ### Q1. What is LangChain and why was it created? What problem does it solve?
 
-<span style='color: red'>LangChain is an open-source framework designed to simplify the development of
+LangChain is an open-source framework designed to simplify the development of
 applications powered by large language models (LLMs). It was created because while
 LLMs like GPT-4 are powerful, building real-world applications requires far more than
 just calling an LLM API: you need to connect LLMs to external data sources, manage
-conversation history, chain multiple steps together, and integrate tools and APIs.</span>
+conversation history, chain multiple steps together, and integrate tools and APIs.
 
-<span stype="color: green">The core problem it solves: LLMs by themselves are stateless and have fixed training
+The core problem it solves: LLMs by themselves are stateless and have fixed training
 knowledge. LangChain bridges the gap between a raw LLM and a production-ready AI
 application by providing modular building blocks for chains, memory, agents, and data
 retrieval — allowing rapid prototyping and enterprise-grade deployment of AI apps like
-chatbots, autonomous agents, and document analysis systems.</span>
+chatbots, autonomous agents, and document analysis systems.
 
-##
+## ------------------------------------------------------------------------------------
+
+$${\color{red}Red}$$
 
 ### Q2. What are the 5 core components of LangChain? Explain each briefly?
 
@@ -46,7 +46,7 @@ web, query databases, write files, and call APIs autonomously.
 history across turns — enabling chatbots and assistants to maintain context across a
 session or even across sessions.
 
-##
+## <!-- Underline1 -->
 
 ### Q3. Explain the difference between a 'Chain' and an 'Agent' in LangChain
 
@@ -64,7 +64,7 @@ Analogy: A Chain is like a recipe — fixed steps, guaranteed output. An Agent i
 chef — given the goal 'make dinner,' they choose what to cook, what ingredients to use,
 and how to prepare them on the fly.
 
-##
+## <!-- Underline -->
 
 ### Q4. What are LangChain 'Tools' and how do Agents use them?
 
